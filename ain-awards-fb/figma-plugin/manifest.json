@@ -1,0 +1,9 @@
+{
+  "name": "AIN Awards 2026 — FB DefTech",
+  "id": "ain-awards-2026-fb-deftech",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": { "allowedDomains": ["none"] }
+}
